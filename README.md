@@ -1,6 +1,6 @@
 # dossier-invoices
 Invoice Generator 
-# Dossier Invoices
+# Dossier. Client Invoices
 
 A lightweight, offline-first invoice generator for Rich Tha Resident X Dossier.
 
